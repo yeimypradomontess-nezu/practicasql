@@ -1,0 +1,1 @@
+INSERT INTO DETALLE_PEDIDO (id_pedido, id_producto, cantidad) VALUES  (1, 1, 1), (1, 2, 2);
